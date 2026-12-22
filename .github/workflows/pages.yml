@@ -20,21 +20,13 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-      - name: Install dependencies
-        run: npm ci
-      - name: Build website for GitHub Pages
+      - name: Prepare existing static site for GitHub Pages
         shell: bash
         run: |
           REPOSITORY_NAME="${GITHUB_REPOSITORY#*/}"
-          if [[ "$REPOSITORY_NAME" == "${GITHUB_REPOSITORY_OWNER}.github.io" ]]; then
-            SITE_BASE_PATH="" npm run build
-          else
-            SITE_BASE_PATH="/$REPOSITORY_NAME" npm run build
+          cp -a thesecondcrush/dist/. dist/
+          if [[ "$REPOSITORY_NAME" != "${GITHUB_REPOSITORY_OWNER}.github.io" ]]; then
+            BASE="/$REPOSITORY_NAME" node -e 'const fs=require("fs"),path=require("path"); function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory())walk(f);else if(e.name.endsWith(".html")){let h=fs.readFileSync(f,"utf8");h=h.replace(/\b(href|src|srcset|data-full-src)="(\/(?!\/)[^"]*)"/g,(_,a,v)=>a+"=\""+process.env.BASE+v+"\"");fs.writeFileSync(f,h)}}} walk("dist")'
           fi
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

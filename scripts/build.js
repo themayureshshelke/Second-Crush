@@ -1,4 +1,4 @@
-const fs = require("fs");
+﻿const fs = require("fs");
 const path = require("path");
 const { buildPages } = require("../src/pages");
 const { business, pages: pageInventory } = require("../src/data/site");

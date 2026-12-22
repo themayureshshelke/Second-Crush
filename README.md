@@ -4,7 +4,7 @@ Static commercial catering website for **The Second Crush** (`https://www.thesec
 
 ## Website Preview
 
-[Open the live website](https://www.thesecondcrush.com/) · [View this GitHub repository](https://github.com/REPLACE_WITH_OWNER/REPLACE_WITH_REPOSITORY)
+[Open the live website](https://www.thesecondcrush.com/) · [View the GitHub repository](https://github.com/themayureshshelke/Second-Crush)
 
 [![The Second Crush website preview](https://image.thum.io/get/width/1200/crop/800/noanimate/https://www.thesecondcrush.com/)](https://www.thesecondcrush.com/)
 
@@ -51,7 +51,7 @@ Hosting Provider serves dist/
 
 ### GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` installs the existing npm dependencies, runs `npm run build`, and publishes `dist/`. It adds the repository path to local site links and assets for project Pages URLs; `owner.github.io` repositories use the root path.
+The workflow in `.github/workflows/pages.yml` publishes the existing static output from `thesecondcrush/dist/` to the Pages artifact. It adds the repository path to local site links and assets for project Pages URLs; `owner.github.io` repositories use the root path. The root `npm run build` currently fails because `src/pages/index.js` imports page component functions that `src/partials/components.js` does not export; the workflow therefore deploys the already generated static site that exists in `thesecondcrush/dist/`.
 
 To publish, push this workflow to the repository's `main` or `master` branch, then open **Settings → Pages** on GitHub and set **Build and deployment → Source** to **GitHub Actions**. The workflow deploys on each subsequent push. Check the **Actions** tab for a successful deploy and use the URL shown there. Configure a custom domain in Pages only if you intend to serve this project from that domain.
 
