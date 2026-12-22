@@ -1,83 +1,62 @@
-# The Second Crush — Static Multi-Page Catering Website Rebuild
+# The Second Crush — Catering Website
 
-Static commercial catering website for **The Second Crush** (`https://www.thesecondcrush.com/`).
+A multi-page frontend website project for a vegetarian catering business. The website helps visitors explore catering services, browse menus and packages, view event photos, and send an enquiry.
 
-## Website Preview
+## Project Overview
 
-[Open the live website](https://www.thesecondcrush.com/) · [View the GitHub repository](https://github.com/themayureshshelke/Second-Crush)
+The aim of this project was to create a clear and user-friendly website experience for a catering business. I worked on planning the website structure, visitor journey, page layouts, visual presentation, and frontend implementation.
 
-[![The Second Crush website preview](https://image.thum.io/get/width/1200/crop/800/noanimate/https://www.thesecondcrush.com/)](https://www.thesecondcrush.com/)
+## My Role
 
-The Second Crush is a multi-page catering website for pure vegetarian weddings, celebrations, and corporate events, with service details, menu and package information, a food gallery, and an enquiry form.
+- Planned the website structure, navigation, and visitor journey.
+- Designed page layouts with usability across desktop and mobile screens in mind.
+- Worked on the website structure and styling using HTML and CSS.
+- Used AI assistance for parts of the JavaScript functionality and reviewed the output against the project requirements.
+- Reviewed layout and design decisions to keep the experience consistent.
 
-## Website Demonstration
+## Main Website Sections
 
-- **Homepage** — introduces the catering service and guides visitors to services, food selections, packages, gallery, and quote requests.
-- **About / Services** — `/about/` explains the business; dedicated service pages cover wedding, corporate, birthday, house-function, and Jain catering.
-- **Menu or Packages** — `/menu/` presents menu selections and `/packages/` describes catering package options.
-- **Gallery** — `/gallery/` showcases event catering images with an interactive lightbox.
-- **Contact / Enquiry** — `/contact/` provides contact details and the catering quote form.
+- Home
+- About
+- Catering services: weddings, corporate events, birthdays, house functions, and Jain catering
+- Location pages
+- Menus and packages
+- Photo gallery
+- Frequently asked questions
+- Contact and catering enquiry form
 
-The pages use responsive layouts and shared navigation. Visitors can browse on desktop or mobile, view gallery images, and send an enquiry or contact the business directly.
+## Key Features
 
-## Technology Stack
-- Pure HTML5
-- CSS (custom design tokens, components, layout grids, responsive media queries)
-- Vanilla JavaScript (ES Modules)
-- Node.js build script (`scripts/build.js`)
-- No React, Next.js, SPA, or client-side routers
+- Multi-page website with shared navigation
+- Responsive layouts for desktop and mobile
+- Mobile navigation menu
+- Gallery image preview
+- Catering enquiry form with input validation
+- WhatsApp enquiry link
 
----
+## Technologies Used
 
-## Deployment Instructions
+- **HTML5** — website structure and content
+- **CSS3** — styling, layouts, and responsive design
+- **JavaScript (Vanilla JS)** — interactive features
+- **Node.js** — project build tools
+- **Git and GitHub** — version control and project hosting
 
-### **IMPORTANT: Deploy `dist/` Directory**
+No frontend framework was used. AI assistance was used for parts of the JavaScript work, and the generated code was reviewed against the intended requirements.
 
-The production build generates static HTML pages, CSS, JS, assets, `robots.txt`, and `sitemap.xml` into the `dist/` directory.
+## What I Learned
 
-```text
-Source Files (src/)
-  ↓
-Build Command (npm run build)
-  ↓
-Output Directory (dist/)
-  ↓
-Hosting Provider serves dist/
-```
+- Planning a website around visitor needs and clear navigation.
+- Turning layout and design ideas into HTML and CSS.
+- Creating responsive layouts for different screen sizes.
+- Reviewing AI-assisted code against project requirements.
+- Organising a multi-page website project and using GitHub for version control.
 
-- **DO NOT** serve the legacy root `index.html`.
-- **DO NOT** serve `src/` directly.
-- Configure web hosts (Netlify, Vercel, Cloudflare Pages, Nginx, Apache, GitHub Pages) to set publish/root directory to `dist/`.
+## Project Links
 
-### GitHub Pages
-
-The workflow in `.github/workflows/pages.yml` publishes the existing static output from `thesecondcrush/dist/` to the Pages artifact. It adds the repository path to local site links and assets for project Pages URLs; `owner.github.io` repositories use the root path. The root `npm run build` currently fails because `src/pages/index.js` imports page component functions that `src/partials/components.js` does not export; the workflow therefore deploys the already generated static site that exists in `thesecondcrush/dist/`.
-
-To publish, push this workflow to the repository's `main` or `master` branch, then open **Settings → Pages** on GitHub and set **Build and deployment → Source** to **GitHub Actions**. The workflow deploys on each subsequent push. Check the **Actions** tab for a successful deploy and use the URL shown there. Configure a custom domain in Pages only if you intend to serve this project from that domain.
-
----
-
-## Build Commands
-
-```bash
-# Build the production static site and run build validation suite
-npm run build
-```
+- **GitHub Repository:** https://github.com/themayureshshelke/Second-Crush
+- **Website Reference:** https://www.thesecondcrush.com/
 
 ---
 
-## JavaScript Architecture
-
-The client-side JavaScript architecture follows a single ES Module entry point:
-
-1. **`src/js/main.js`** (ES Module loaded with `type="module"` in generated HTML):
-   - Initializes `navigation.js` (mobile drawer toggle, focus trapping, Escape key listener).
-   - Initializes `gallery.js` (accessible image lightbox modal).
-   - Initializes `quote.js` (catering quote form validation, minimum event date setting).
-   - Handles data tracking events for CTAs.
-
-2. **`src/js/analytics.js`** (Deferred global analytics tracking wrapper).
-
-3. **`src/js/site.js`** (Legacy single-file script kept as a fallback; protected by `window.__tscMainInitialized` to prevent double event listeners).
-
----
+*This project focuses on website planning, UI layout, and frontend implementation. JavaScript assistance is noted above to accurately represent my contribution.*
