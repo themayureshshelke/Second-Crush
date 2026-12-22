@@ -1,0 +1,65 @@
+/* Mobile / Touch Responsive Breakpoints */
+
+@media (max-width: 991px) {
+  .site-nav {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .header-actions .button-whatsapp {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .header-inner {
+    height: 68px;
+  }
+
+  .brand span {
+    font-size: 1.15rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .trust-strip-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-12);
+  }
+
+  .cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cta-actions .button {
+    width: 100%;
+  }
+
+  .package-grid,
+  .event-types-grid,
+  .why-grid,
+  .locations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 992px) {
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--space-48);
+    align-items: center;
+  }
+}

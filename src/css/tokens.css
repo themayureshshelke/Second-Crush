@@ -1,0 +1,56 @@
+:root {
+  /* Color Palette - Premium Indian Hospitality & Modern Editorial */
+  --color-bg: #fbf8f1;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #ffffff;
+  --color-text: #161616;
+  --color-text-muted: #5c554e;
+  --color-text-subtle: #8c8277;
+  --color-border: #e8e1d5;
+  --color-border-dark: #2c2825;
+
+  /* Charcoal (Dominant action & structure) & Restrained Warm Gold (Accent) */
+  --color-charcoal: #161616;
+  --color-charcoal-hover: #2a2a2a;
+  --color-gold: #b8860b;
+  --color-gold-hover: #996e08;
+  --color-gold-light: #f7f1e3;
+
+  /* State Colors */
+  --color-success: #247a4d;
+  --color-warning: #a66f00;
+  --color-danger: #b3261e;
+
+  /* Typography Scale */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* Spacing Scale (4, 8, 12, 16, 24, 32, 48, 64, 96) */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  /* Border Radii */
+  --radius-6: 6px;
+  --radius-10: 10px;
+  --radius-14: 14px;
+
+  /* Container Widths */
+  --container-mobile: 100%;
+  --container-tablet: 720px;
+  --container-desktop: 1140px;
+  --container-wide: 1280px;
+
+  /* Shadows & Focus */
+  --shadow-subtle: 0 4px 20px rgba(22, 22, 22, 0.05);
+  --shadow-card: 0 10px 30px rgba(22, 22, 22, 0.06);
+  --focus-ring: 2px solid var(--color-gold);
+  --focus-offset: 3px;
+}

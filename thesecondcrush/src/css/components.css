@@ -1,0 +1,111 @@
+.skip-link {
+  position: absolute;
+  left: var(--space-16);
+  top: calc(var(--space-64) * -1);
+  z-index: 20;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-6);
+  padding: var(--space-8) var(--space-12);
+}
+
+.skip-link:focus {
+  top: var(--space-16);
+}
+
+.button,
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-6);
+  padding: var(--space-8) var(--space-16);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.button-primary {
+  background: var(--color-gold);
+  color: var(--color-white);
+}
+
+.button-secondary,
+.button-outline {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.button-whatsapp {
+  background: #25d366;
+  color: var(--color-white);
+}
+
+.button-text {
+  min-height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-primary);
+}
+
+.card,
+.testimonial,
+.gallery-item,
+.faq-item {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-10);
+  background: var(--color-white);
+}
+
+.badge {
+  display: inline-flex;
+  border-radius: var(--radius-6);
+  padding: var(--space-4) var(--space-8);
+  background: var(--color-warm-ivory);
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  list-style: none;
+  padding: 0;
+}
+
+.section-heading {
+  max-width: 720px;
+}
+
+.form-control,
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-6);
+  padding: var(--space-12);
+  background: var(--color-white);
+  color: var(--color-text-primary);
+}
+
+.form-error {
+  color: var(--color-danger);
+}
+
+.form-success {
+  color: var(--color-success);
+}
+
+.sticky-cta {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-white);
+}

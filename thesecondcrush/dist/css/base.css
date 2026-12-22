@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  background: #fff;
+  padding: 0.5rem;
+  z-index: 20;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.container {
+  width: min(1120px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.site-header,
+.site-footer,
+.cta,
+.hero {
+  border-block: 1px solid #ddd;
+  padding-block: 1rem;
+}
+
+.header-inner,
+.hero-grid,
+.footer-grid,
+.contact-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+}
+
+.site-nav ul,
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.card,
+.faq-item,
+.quote-form {
+  border: 1px solid #ddd;
+  padding: 1rem;
+}
+
+.button,
+button {
+  display: inline-block;
+  border: 1px solid currentColor;
+  padding: 0.65rem 1rem;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin-block-start: 0.25rem;
+  padding: 0.6rem;
+}
+
+.quote-form {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 760px) {
+  .header-inner {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .site-nav {
+    justify-self: end;
+  }
+
+  .hero-grid,
+  .footer-grid,
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+@media (max-width: 759px) {
+  .site-nav[hidden] {
+    display: none;
+  }
+}

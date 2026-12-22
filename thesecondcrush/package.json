@@ -1,0 +1,9 @@
+{
+  "name": "the-second-crush-static-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static multi-page website generator for The Second Crush.",
+  "scripts": {
+    "build": "node scripts/build.js"
+  }
+}
