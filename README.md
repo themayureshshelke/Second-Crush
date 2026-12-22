@@ -81,8 +81,3 @@ The client-side JavaScript architecture follows a single ES Module entry point:
 3. **`src/js/site.js`** (Legacy single-file script kept as a fallback; protected by `window.__tscMainInitialized` to prevent double event listeners).
 
 ---
-
-## SEO & Indexability Policy
-
-- **Draft / Placeholder Pages**: Any page containing unverified `TODO` content or placeholder copy is automatically assigned `<meta name="robots" content="noindex, follow">` and excluded from `sitemap.xml`.
-- **Production-Ready Pages**: Setting `isProductionReady: true` in `src/data/site.js` marks the page as `<meta name="robots" content="index, follow">` and includes it in `sitemap.xml`.
